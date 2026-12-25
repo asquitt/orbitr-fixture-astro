@@ -11,25 +11,6 @@ import Base from "../layouts/Base.astro";
       <li>Gutters and flashing</li>
     </ul>
     <p><a href="/about/">About</a></p>
-    <section class="cards">
-      <article class="card"><h2>Repairs</h2><p>A small leak is looked at before it becomes a large one.</p><a href="/about/">How we work</a></article>
-      <article class="card"><h2>Replacement</h2><p>The old roof comes off, and the new one goes on in one visit.</p><a href="/about/">About our crews</a></article>
-      <article class="card"><h2>Gutters</h2><p>We clear, mend and hang gutters on houses of every size.</p><a href="/about/">Ask about gutters</a></article>
-    </section>
-    <p><a class="main" href="/about/">Book a visit</a> <a class="second" href="/about/">See our work</a></p>
     <p id="fixture-marker">fixture marker: astro-r1</p>
   </main>
 </Base>
-
-<style is:global>
-  @font-face { font-family: "primaryFont"; src: url("/f1.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
-  body { margin: 0; background: #f2c14e; color: #2f4455; font-family: "primaryFont", sans-serif; }
-  header, main, footer { max-width: 1080px; margin: 0 auto; padding: 24px; }
-  h1, h2 { color: #2f4455; }
-  a { color: #17594f; }
-  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-  .card { border: 1px solid #d9a93a; border-radius: 12px; padding: 24px; }
-  .main, .second { display: inline-block; padding: 14px 28px; border-radius: 8px; color: #ffffff; text-decoration: none; }
-  .main { background: #2f4455; border: 2px solid #1d2b36; }
-  .second { background: #1f7a6d; }
-</style>
