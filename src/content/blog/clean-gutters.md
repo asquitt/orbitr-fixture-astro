@@ -1,5 +1,5 @@
 ---
-title: How often to clean your gutters
+title: When to clean your gutters
 description: Twice a year is enough for most homes.
 summary: Twice a year for most homes.
 ---
