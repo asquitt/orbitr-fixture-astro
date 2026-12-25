@@ -1,0 +1,18 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+const posts = await getCollection("blog");
+---
+<Base title="Copperline Roofing | Blog" description="Short notes on looking after a roof, from Copperline Roofing.">
+  <main>
+    <h1>Blog</h1>
+    <ul>
+      {posts.map((post) => (
+        <li>
+          <a href={`/blog/${post.id.replace(/^\d{4}-\d\d-\d\d-/, "")}/`}>{post.data.title}</a>
+          <p>{post.data.summary}</p>
+        </li>
+      ))}
+    </ul>
+  </main>
+</Base>

@@ -2,6 +2,12 @@
   "name": "orbitr-fixture-astro",
   "private": true,
   "type": "module",
-  "scripts": { "dev": "astro dev", "build": "astro build" },
-  "dependencies": { "astro": "7.3.8" }
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "8.1.6",
+    "astro": "7.3.8"
+  }
 }
