@@ -1,6 +1,6 @@
 ---
 title: When to clean your gutters
-description: Twice a year is enough for most homes.
+description: Clean gutters in spring and in late fall. Homes under tall trees need it more often.
 summary: Twice a year for most homes.
 ---
 
